@@ -73,6 +73,6 @@
 ## 📊 Recently Projects
 | Project name  |  Notebook/Link    |  Technologies    |  Data Source  | Notes | 
 | ------------        | ------------        | ------------ | ------------    |------------ |
-| **Análise de vendas** | [https://bit.ly/4m5axH7]() | PostgreSQL | data.csv | 🚧 In progress – The project aims to develop a Sales Data Warehouse based on the Star Schema model, enabling business queries and strategic analysis to support decision-making.|
+| **Sales Analysis** | [https://bit.ly/4m5axH7]() | PostgreSQL | data.csv | 🚧 In progress – The project aims to develop a Sales Data Warehouse based on the Star Schema model, enabling business queries and strategic analysis to support decision-making.|
 
 
