@@ -10,7 +10,6 @@
 🚀 Passionate about turning data into actionable insights and driving efficiency through analytics.
 
 
-
 ## 🤖 Skills and Technologies
 
 <img 
@@ -68,7 +67,12 @@
 />
 
 
-
-
 <br/>
 <br/>
+
+## 📊 Recently Projects
+| Project name  |  Notebook or Link    |  Technologie    |  Data Source  |  Observation | 
+| ------------        | ------------        | ------------ | ------------    |------------ |
+| **Análise de vendas** | [https://bit.ly/4m5axH7]() | PostgreSQL | data.csv | 🚧 Em construção – The project aims to develop a Sales Data Warehouse based on the Star Schema model, enabling business queries and strategic analysis to support decision-making.|
+
+
